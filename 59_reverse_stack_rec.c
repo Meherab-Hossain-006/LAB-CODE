@@ -1,0 +1,2 @@
+#include <stdio.h>
+int a[100],n;void insert(int x){int i;for(i=n;i>0;i--)a[i]=a[i-1];a[0]=x;n++;}void rev(){int x;if(n==0)return; x=a[0]; for(int i=0;i<n-1;i++)a[i]=a[i+1]; n--; rev(); insert(x);}int main(){int i;scanf("%d",&n);for(i=0;i<n;i++)scanf("%d",&a[i]);rev();for(i=0;i<n;i++)printf("%d ",a[i]);return 0;}

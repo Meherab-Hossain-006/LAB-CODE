@@ -1,0 +1,2 @@
+#include <stdio.h>
+int main(){int n,i,a[100],k,l=0,r,m;scanf("%d",&n);for(i=0;i<n;i++)scanf("%d",&a[i]);scanf("%d",&k);r=n-1;while(l<=r){m=(l+r)/2;if(a[m]==k){printf("Found");return 0;}else if(a[m]<k)l=m+1;else r=m-1;}printf("Not Found");return 0;}

@@ -1,0 +1,2 @@
+#include <stdio.h>
+int main(){ float a,b; char o; scanf("%f %c %f",&a,&o,&b); switch(o){case '+':printf("%f",a+b);break;case '-':printf("%f",a-b);break;case '*':printf("%f",a*b);break;case '/':printf("%f",a/b);break;} return 0; }
